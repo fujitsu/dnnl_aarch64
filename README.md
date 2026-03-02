@@ -4,7 +4,7 @@
 - Optimized to ARMv8-A architecture with the Scalable Vector Extension (SVE)
 - The key components are **Xbyak**, **Xbyak_aarch64**, and **Xbyak_Translator**
   - **Xbyak** :  A JIT-assembler for x86 and x64 architectures developed by Shigeo MITSUNARI (Cybozu Labs Inc.)
-  - **Xbyak_aarch64** : A JIT-assembler for ARMv8-A architecture of Xbayk
+  - **Xbyak_aarch64** : A JIT-assembler for ARMv8-A architecture of Xbyak
   - **Xbyak_Translator** : A translator which generates JIT functions for ARMv8 with SVE from JIT functions for x86
 - Developed based on version 0.21.2 of Deep Neural Network Library (DNNL) by Intel(R)
 
@@ -34,7 +34,7 @@ Reference implementations by C++ run other than those above operations and unsup
 
 | **CPU**      | Fujitsu FX1000 / 700                  |
 | ------------ | ------------------------------------- |
-| **OS**       | RedHad 8.1 / Centos 8.1               |
+| **OS**       | RedHat 8.1 / CentOS 8.1               |
 | **Compiler** | Fujitsu compiler / GCC 8.3.1 20190507 |
 
 
@@ -71,7 +71,7 @@ ln -sf xed-install-base-* xed
 popd
 ```
 
-4. Build DNNN_aarch64
+4. Build DNNL_aarch64
 
 ```
 mkdir build_aarch64
